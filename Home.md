@@ -1,3 +1,16 @@
+# Daniel Felipe Guevara Rodriguez 
+***
+
+
+## Ingenieria de software 
+
+## Cuarto semestre 
+
+## daniel.guevararodr@campusucc.edu.co
+
+## Caso de estudio
+
+Los laboratorios de cómputo necesitan un sistema que permita a los estudiantes reservar computadoras o espacios por franja horaria. Debe controlar el aforo, notificar cambios de disponibilidad, y permitir a los administradores bloquear equipos en mantenimiento.
 **# Objetivos del Proyecto**
 
 * Facilitar el acceso: Permitir que los estudiantes reserven computadoras y espacios de forma sencilla y en tiempo real.
