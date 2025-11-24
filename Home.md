@@ -11,6 +11,8 @@
 ## Caso de estudio
 
 Los laboratorios de cómputo necesitan un sistema que permita a los estudiantes reservar computadoras o espacios por franja horaria. Debe controlar el aforo, notificar cambios de disponibilidad, y permitir a los administradores bloquear equipos en mantenimiento.
+
+
 **# Objetivos del Proyecto**
 
 * Facilitar el acceso: Permitir que los estudiantes reserven computadoras y espacios de forma sencilla y en tiempo real.
@@ -18,7 +20,7 @@ Los laboratorios de cómputo necesitan un sistema que permita a los estudiantes 
 * Mejorar la experiencia: Proporcionar una interfaz intuitiva y notificaciones automáticas sobre cambios en las reservas.
 * Garantizar calidad de servicio: Asegurar disponibilidad, rendimiento y seguridad mediante estándares de no-funcionalidad rigurosos.
 
-# **Características Principales**
+
 
 ## Funcionalidades Estudiantiles
 
