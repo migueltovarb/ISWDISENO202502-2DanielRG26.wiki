@@ -4,11 +4,18 @@
 
 ## Ingenieria de software 
 
+
 ## Cuarto semestre 
+
 
 ## daniel.guevararodr@campusucc.edu.co
 
+
+
 ## Caso de estudio
+
+18. Sistema de Gestión de Turnos en Laboratorios
+
 
 Los laboratorios de cómputo necesitan un sistema que permita a los estudiantes reservar computadoras o espacios por franja horaria. Debe controlar el aforo, notificar cambios de disponibilidad, y permitir a los administradores bloquear equipos en mantenimiento.
 
